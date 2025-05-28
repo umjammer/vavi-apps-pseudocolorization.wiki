@@ -45,4 +45,4 @@ RSS を眺めていると表題『』内の記事が目に入りました。[サ
 ### 追記 2017-12-01
 
 - [こんなもの](http://poolytooth.blog.fc2.com/blog-entry-2.html)がwww
-- [利用者](http://android.undo.jp/wp/?page_id=52)もいた！
+- [利用者](https://web.archive.org/web/20150927143921/https://android.undo.jp/wp/?page_id=52)もいた！
