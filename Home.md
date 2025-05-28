@@ -28,7 +28,7 @@ RSS を眺めていると表題『』内の記事が目に入りました。[サ
 
 ### まとめ
 
-キャバ嬢ちゃんたちは元々カラーの絵なので、白黒にしてもトーンが効いてて自動着色の恩恵をモロに受けてますね。受けすぎてちょっと感動が薄いです。やはり[このサイト](http://shimz.me/labo/autocolor/)のような、もともと白黒のまさにコミックというイメージに色がつくほうが感動が大きいです。
+キャバ嬢ちゃんたちは元々カラーの絵なので、白黒にしてもトーンが効いてて自動着色の恩恵をモロに受けてますね。受けすぎてちょっと感動が薄いです。やはり[このサイト](https://web.archive.org/web/20130317021821/http://shimz.me/labo/autocolor/)のような、もともと白黒のまさにコミックというイメージに色がつくほうが感動が大きいです。
 
 プログラムはこちらです。
 - [ColorCurveOp.java](https://github.com/umjammer/vavi-image-sandbox/blob/master/src/main/java/vavix/awt/image/color/ColorCurveOp.java)
