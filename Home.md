@@ -1,6 +1,6 @@
 # 『「MangaMeeya（マンガミーヤ）」 “自動着色”機能すげぇｗｗｗｗｗｗｗｗｗ』の内情に迫る
 
-RSS を眺めていると表題『』内の記事が目に入りました。[サイト]()(エロ広告有り注意)を覗いてみるとたしかにすごいです。久々に面白そうな技術だなと思い、内情を調べてみることにしました。
+RSS を眺めていると表題『』内の記事が目に入りました。[サイト](https://web.archive.org/web/20120607132157/https://alfalfalfa.com/archives/5159386.html)(エロ広告有り注意)を覗いてみるとたしかにすごいです。久々に面白そうな技術だなと思い、内情を調べてみることにしました。
 
 [MangaMeeya](http://mangameeya.blogspot.jp/) は Windows のコミックビューアとして代表的なソフトの一つです。そして MangaMeeya は [AviSynth](https://sourceforge.net/projects/avisynth2/) をプラグインとして使用できるみたいです。AviSynth は様々な動画処理をプラグインを用いて行なう、これも有名なソフトです。私は以前お世話になったことがあります。その AviSynth のプラグインの一つに [GiCoCu](https://avisynth.org.ru/docs/english/externalfilters/gicocu.htm) というものがあり、これが実際の自動着色を行なっていることがわかりました。
 
